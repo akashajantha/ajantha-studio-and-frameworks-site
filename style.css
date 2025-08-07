@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3b3b3d;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #070101;
+    color: rgb(242, 237, 237);
+    padding: 20px;
+  }
+  
+  nav a {
+    color: rgb(122, 123, 124);
+    margin-right: 20px;
+    text-decoration: none;
+  }
+  
+  main {
+    padding: 20px;
+    background-color: rgb(116, 116, 123);
+  }
+  
+  footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+  }
+  
+  .gallery img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+  
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+  
+
+  .logo {
+    height: 80px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 15px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  header h1 {
+    margin: 0;
+    padding-left: 10px;
+    font-size: 45px;
+  }
+  
